@@ -1,4 +1,13 @@
 
+### Step 1:
+Run redis server on docker 
+
+> docker pull redis
+> docker run -d -p 6379:6379 --name redis redis:latest
+
+
+
+
 
 ### # Resource to follow:
 [Introduction to Spring Data Redis](https://www.baeldung.com/spring-data-redis-tutorial)
