@@ -1,4 +1,4 @@
-### Flatter environ setup (Ubuntu ) : 
+### Flatter environment setup (Ubuntu 16.0.4) : 
 
 * Download and tar 
 * `nano $HOME/.bash_profile`
