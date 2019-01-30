@@ -8,3 +8,23 @@ add these line
 * `export PATH=/home/nahid/workspace/flatter/flutter/bin:$PATH`
 *  `source $HOME/.bash_profile`
 * `flatter doctor`
+
+pubspec.yaml 
+
+`name: fimessaging`
+`description: Flutter plugin for Firebase Cloud Messaging, a cross-platform`
+  `messaging solution that lets you reliably deliver messages on Android and iOS.`
+`author: Flutter Team <flutter-dev@googlegroups.com>`
+`homepage: https://github.com/flutter/plugins/tree/master/packages/firebase_messaging`
+`version: 3.0.0`
+
+
+`dependencies:`
+  `flutter:`
+    `sdk: flutter`
+  `firebase_messaging:`
+    `git:`
+     `url: git://github.com/flutter/plugins.git`
+     `path: packages/firebase_messaging`
+
+  `firebase_core: ^0.3.0`
