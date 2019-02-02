@@ -29,3 +29,8 @@ pubspec.yaml
 >      path: packages/firebase_messaging
 
 >   firebase_core: ^0.3.0
+
+
+Resources
+
+[Flutter With Firebase](https://www.youtube.com/watch?v=FfTrbKtnvTo)
