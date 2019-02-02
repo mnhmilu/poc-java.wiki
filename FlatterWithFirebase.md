@@ -31,6 +31,29 @@ pubspec.yaml
 >   firebase_core: ^0.3.0
 
 
+Critical CheckList:
+
+* Outside Gradle 
+
+`subprojects {`
+    `project.configurations.all {`
+        `resolutionStrategy.eachDependency { details ->`
+            `if (details.requested.group == 'com.android.support'`
+                    `&& !details.requested.name.contains('multidex') ) {`
+                `details.useVersion "26.1.0"`
+            `}`
+        `}`
+    `}`
+`}`
+
+* Gradle inside App
+
+` defaultConfig {`
+      `******`
+      `multiDexEnabled true`
+    `}`
+
+
 Resources
 
 [Flutter With Firebase](https://www.youtube.com/watch?v=FfTrbKtnvTo)
