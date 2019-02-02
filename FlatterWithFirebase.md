@@ -57,3 +57,5 @@ Critical CheckList:
 Resources
 
 [Flutter With Firebase](https://www.youtube.com/watch?v=FfTrbKtnvTo)
+
+[flutter with firebase ](https://www.youtube.com/watch?v=PzjxZsz3Tjk&t=955s)
