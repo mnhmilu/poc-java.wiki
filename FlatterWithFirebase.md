@@ -59,3 +59,5 @@ Resources
 [Flutter With Firebase](https://www.youtube.com/watch?v=FfTrbKtnvTo)
 
 [flutter with firebase ](https://www.youtube.com/watch?v=PzjxZsz3Tjk&t=955s)
+
+[Flutter Push Notification Article](http://myhexaville.com/2018/04/09/flutter-push-notifications-with-firebase-cloud-messaging/)
