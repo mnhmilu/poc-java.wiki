@@ -2,6 +2,9 @@ Firebase with Spring Boot Project
 
 deviceToken = FCM Token // generated from mobile device boot start
 
+server key can be found at 
+
+> Firebase >> Project X >> Settings >> Cloud Messaging >> Server key
 
 
 ### Postman Sample
