@@ -6,6 +6,14 @@ Run redis server on docker
 > docker run -d -p 6379:6379 --name redis redis:latest
 
 
+### Common Redis-cli commands
+
+> redis-cli
+> keys *
+> hgetall key
+> ttl key
+> flushall
+
 
 
 
