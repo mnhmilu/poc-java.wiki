@@ -8,11 +8,11 @@ Run redis server on docker
 
 ### Common Redis-cli commands
 
-> redis-cli
-> keys *
-> hgetall key
-> ttl key
-> flushall
+`redis-cli`
+`keys *`
+`hgetall key`
+`ttl key`
+`flushall`
 
 
 
