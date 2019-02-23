@@ -14,7 +14,13 @@ Run redis server on docker
 `ttl key`
 `flushall`
 
+### Redis Spring Repository
 
+> Spring Template
+
+> Redis Connection Factory
+
+> HashOperation
 
 
 ### # Resource to follow:
