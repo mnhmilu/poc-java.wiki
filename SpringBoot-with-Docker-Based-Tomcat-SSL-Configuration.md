@@ -4,4 +4,4 @@
 4. Call Docerized SSL API from a client application
 
 
-[Codebase location](https://github.com/mnhmilu/poc/tree/master/Docker/tomcat/tomcat-spirntBootSSL)
+[Codebase location and Readme for details](https://github.com/mnhmilu/poc/tree/master/Docker/tomcat/tomcat-spirntBootSSL)
